@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T11:23:36Z",
+ "generated_at": "2026-12-07T11:24:29Z",
  "prices_as_of": "2026-11-27T20:16:46Z",
  "scrape": {
-  "started": "2026-12-06T11:22:06Z",
-  "finished": "2026-12-06T11:23:36Z",
+  "started": "2026-12-07T11:22:54Z",
+  "finished": "2026-12-07T11:24:29Z",
   "mode": "live",
   "runner": "github-actions",
   "ok": 18,
@@ -14,21 +14,21 @@
   "retailer_confirmed_prices": 18,
   "user_reported_prices": 0,
   "by_retailer": {
-   "bestbuy": {
-    "ok": 0,
-    "failed": 77
-   },
    "asus": {
     "ok": 10,
     "failed": 3
    },
-   "lenovo": {
-    "ok": 8,
-    "failed": 0
+   "bestbuy": {
+    "ok": 0,
+    "failed": 77
    },
    "razer": {
     "ok": 0,
     "failed": 2
+   },
+   "lenovo": {
+    "ok": 8,
+    "failed": 0
    }
   },
   "notes": [
@@ -1688,7 +1688,7 @@
      "deal_ends": "2026-11-29T04:59:00Z",
      "deal_label": "Black Friday deal",
      "stale": true,
-     "error": "skipped: site kept refusing requests this run"
+     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
     }
    ],
    "price": 1049.99,
@@ -3634,7 +3634,7 @@
      "manual": false,
      "price": 2199.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:28Z",
+     "checked_at": "2026-12-07T11:24:03Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -3793,6 +3793,10 @@
     ],
     [
      "2026-12-06",
+     2199.99
+    ],
+    [
+     "2026-12-07",
      2199.99
     ]
    ]
@@ -6731,7 +6735,7 @@
      "deal_ends": "2026-11-29T04:59:00Z",
      "deal_label": "Black Friday deal",
      "stale": true,
-     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
+     "error": "skipped: site kept refusing requests this run"
     }
    ],
    "price": 2724.99,
@@ -7515,7 +7519,7 @@
      "manual": false,
      "price": 4299.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:02Z",
+     "checked_at": "2026-12-07T11:23:32Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -7614,6 +7618,10 @@
     ],
     [
      "2026-12-06",
+     4299.99
+    ],
+    [
+     "2026-12-07",
      4299.99
     ]
    ]
@@ -8108,7 +8116,7 @@
      "manual": false,
      "price": 4499.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:22:53Z",
+     "checked_at": "2026-12-07T11:23:33Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9184,7 +9192,7 @@
      "manual": false,
      "price": 1549.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:23:13Z",
+     "checked_at": "2026-12-07T11:23:20Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9340,6 +9348,10 @@
     [
      "2026-12-06",
      1549.99
+    ],
+    [
+     "2026-12-07",
+     1549.99
     ]
    ]
   },
@@ -9409,7 +9421,7 @@
      "manual": false,
      "price": 1799.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:23:24Z",
+     "checked_at": "2026-12-07T11:23:27Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9565,6 +9577,10 @@
     [
      "2026-12-06",
      1799.99
+    ],
+    [
+     "2026-12-07",
+     1799.99
     ]
    ]
   },
@@ -9636,7 +9652,7 @@
      "manual": false,
      "price": 2399.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:23Z",
+     "checked_at": "2026-12-07T11:23:38Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9792,6 +9808,10 @@
     [
      "2026-12-06",
      2399.99
+    ],
+    [
+     "2026-12-07",
+     2399.99
     ]
    ]
   },
@@ -9861,7 +9881,7 @@
      "manual": false,
      "price": 1799.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:22:56Z",
+     "checked_at": "2026-12-07T11:24:14Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10017,6 +10037,10 @@
     [
      "2026-12-06",
      1799.99
+    ],
+    [
+     "2026-12-07",
+     1799.99
     ]
    ]
   },
@@ -10084,7 +10108,7 @@
      "manual": false,
      "price": 2499.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:22:46Z",
+     "checked_at": "2026-12-07T11:24:15Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10239,6 +10263,10 @@
     ],
     [
      "2026-12-06",
+     2499.99
+    ],
+    [
+     "2026-12-07",
      2499.99
     ]
    ]
@@ -10310,7 +10338,7 @@
      "manual": false,
      "price": 2499.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:34Z",
+     "checked_at": "2026-12-07T11:23:20Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10465,6 +10493,10 @@
     ],
     [
      "2026-12-06",
+     2499.99
+    ],
+    [
+     "2026-12-07",
      2499.99
     ]
    ]
@@ -10542,7 +10574,7 @@
      "manual": false,
      "price": 3599.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:07Z",
+     "checked_at": "2026-12-07T11:24:04Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10697,6 +10729,10 @@
     ],
     [
      "2026-12-06",
+     3599.99
+    ],
+    [
+     "2026-12-07",
      3599.99
     ]
    ]
@@ -10980,15 +11016,15 @@
      "sku": "83F300BAUS",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-5i-gen-10-16-inch-intel/83f300baus",
      "manual": false,
-     "price": 2379.99,
+     "price": 2666.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:22:41Z",
+     "checked_at": "2026-12-07T11:23:51Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2379.99,
+   "price": 2666.99,
    "price_retailer": "Lenovo.com",
    "price_status": "unavailable",
    "regular": null,
@@ -11130,6 +11166,10 @@
     [
      "2026-12-06",
      2379.99
+    ],
+    [
+     "2026-12-07",
+     2666.99
     ]
    ]
   },
@@ -11198,15 +11238,15 @@
      "sku": "83NN0039US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-5i-gen-10-16-inch-intel/83nn0039us",
      "manual": false,
-     "price": 2199.99,
+     "price": 2308.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:18Z",
+     "checked_at": "2026-12-07T11:23:41Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2199.99,
+   "price": 2308.99,
    "price_retailer": "Lenovo.com",
    "price_status": "live",
    "regular": null,
@@ -11356,6 +11396,10 @@
     [
      "2026-12-06",
      2199.99
+    ],
+    [
+     "2026-12-07",
+     2308.99
     ]
    ]
   },
@@ -11424,15 +11468,15 @@
      "sku": "83F300BBUS",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-5i-gen-10-16-inch-intel/83f300bbus",
      "manual": false,
-     "price": 2989.99,
+     "price": 3465.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:22:34Z",
+     "checked_at": "2026-12-07T11:23:46Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2989.99,
+   "price": 3465.99,
    "price_retailer": "Lenovo.com",
    "price_status": "live",
    "regular": null,
@@ -11582,6 +11626,10 @@
     [
      "2026-12-06",
      2989.99
+    ],
+    [
+     "2026-12-07",
+     3465.99
     ]
    ]
   },
@@ -11650,15 +11698,15 @@
      "sku": "83LU004WUS",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-5i-gen-10-16-inch-intel/83lu004wus",
      "manual": false,
-     "price": 2919.99,
+     "price": 3019.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:23:33Z",
+     "checked_at": "2026-12-07T11:24:10Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2919.99,
+   "price": 3019.99,
    "price_retailer": "Lenovo.com",
    "price_status": "unavailable",
    "regular": null,
@@ -11804,6 +11852,10 @@
     [
      "2026-12-06",
      2919.99
+    ],
+    [
+     "2026-12-07",
+     3019.99
     ]
    ]
   },
@@ -11874,15 +11926,15 @@
      "sku": "83F00005US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5i-gen-10-15-inch-intel/83f00005us",
      "manual": false,
-     "price": 2269.99,
+     "price": 2373.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:22:35Z",
+     "checked_at": "2026-12-07T11:24:11Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2269.99,
+   "price": 2373.99,
    "price_retailer": "Lenovo.com",
    "price_status": "unavailable",
    "regular": null,
@@ -12032,6 +12084,10 @@
     [
      "2026-12-06",
      2269.99
+    ],
+    [
+     "2026-12-07",
+     2373.99
     ]
    ]
   },
@@ -12102,15 +12158,15 @@
      "sku": "83F00006US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5i-gen-10-15-inch-intel/83f00006us",
      "manual": false,
-     "price": 1999.99,
+     "price": 2031.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:23:07Z",
+     "checked_at": "2026-12-07T11:23:57Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 1999.99,
+   "price": 2031.99,
    "price_retailer": "Lenovo.com",
    "price_status": "live",
    "regular": null,
@@ -12256,6 +12312,10 @@
     [
      "2026-12-06",
      1999.99
+    ],
+    [
+     "2026-12-07",
+     2031.99
     ]
    ]
   },
@@ -12325,15 +12385,15 @@
      "sku": "83F500M0US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-7i-gen-10-16-inch-intel/83f500m0us",
      "manual": false,
-     "price": 4559.99,
+     "price": 5094.99,
      "in_stock": false,
-     "checked_at": "2026-12-06T11:23:18Z",
+     "checked_at": "2026-12-07T11:23:41Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 4559.99,
+   "price": 5094.99,
    "price_retailer": "Lenovo.com",
    "price_status": "unavailable",
    "regular": null,
@@ -12483,6 +12543,10 @@
     [
      "2026-12-06",
      4559.99
+    ],
+    [
+     "2026-12-07",
+     5094.99
     ]
    ]
   },
@@ -12552,15 +12616,15 @@
      "sku": "83F500M2US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-7i-gen-10-16-inch-intel/83f500m2us",
      "manual": false,
-     "price": 3999.99,
+     "price": 3899.99,
      "in_stock": true,
-     "checked_at": "2026-12-06T11:22:53Z",
+     "checked_at": "2026-12-07T11:24:23Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 3999.99,
+   "price": 3899.99,
    "price_retailer": "Lenovo.com",
    "price_status": "live",
    "regular": null,
@@ -12710,6 +12774,10 @@
     [
      "2026-12-06",
      3999.99
+    ],
+    [
+     "2026-12-07",
+     3899.99
     ]
    ]
   },
