@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T11:23:23Z",
+ "generated_at": "2026-12-18T11:23:21Z",
  "prices_as_of": "2026-11-27T20:16:46Z",
  "scrape": {
-  "started": "2026-12-17T11:21:48Z",
-  "finished": "2026-12-17T11:23:23Z",
+  "started": "2026-12-18T11:21:40Z",
+  "finished": "2026-12-18T11:23:21Z",
   "mode": "live",
   "runner": "github-actions",
   "ok": 18,
@@ -2769,7 +2769,7 @@
      "on_sale": false,
      "regular_label": "Comp. Value",
      "stale": true,
-     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
+     "error": "skipped: site kept refusing requests this run"
     }
    ],
    "price": 1899.99,
@@ -3632,15 +3632,15 @@
      "sku": "FA401EA-DS96",
      "url": "https://eshop.asus.com/us/rog/90nr0pm1-m000m0-asus-tuf-gaming-a14-2026-fa401ea.html",
      "manual": false,
-     "price": 2199.99,
+     "price": 1899.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:23:09Z",
+     "checked_at": "2026-12-18T11:22:36Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2199.99,
+   "price": 1899.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -3838,6 +3838,10 @@
     [
      "2026-12-17",
      2199.99
+    ],
+    [
+     "2026-12-18",
+     1899.99
     ]
    ]
   },
@@ -6233,7 +6237,7 @@
      "on_sale": false,
      "note": "Best Buy's page no longer lists a price or offer",
      "stale": true,
-     "error": "skipped: site kept refusing requests this run"
+     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
     }
    ],
    "price": 3299.99,
@@ -7559,7 +7563,7 @@
      "manual": false,
      "price": 4299.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:23:19Z",
+     "checked_at": "2026-12-18T11:22:58Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -7702,6 +7706,10 @@
     ],
     [
      "2026-12-17",
+     4299.99
+    ],
+    [
+     "2026-12-18",
      4299.99
     ]
    ]
@@ -8196,7 +8204,7 @@
      "manual": false,
      "price": 4499.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:31Z",
+     "checked_at": "2026-12-18T11:22:34Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9270,15 +9278,15 @@
      "sku": "FA608UHI-OB73",
      "url": "https://eshop.asus.com/us/rog/90nr0ks1-m00dz0-asus-tuf-gaming-a16-2025.html",
      "manual": false,
-     "price": 1549.99,
+     "price": 1299.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:23:02Z",
+     "checked_at": "2026-12-18T11:22:05Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 1549.99,
+   "price": 1299.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -9472,6 +9480,10 @@
     [
      "2026-12-17",
      1549.99
+    ],
+    [
+     "2026-12-18",
+     1299.99
     ]
    ]
   },
@@ -9539,15 +9551,15 @@
      "sku": "FA608UMI-NB73",
      "url": "https://eshop.asus.com/us/rog/90nr0kv1-m00fb0-asus-tuf-gaming-a16-2025.html",
      "manual": false,
-     "price": 1799.99,
+     "price": 1399.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:14Z",
+     "checked_at": "2026-12-18T11:22:13Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 1799.99,
+   "price": 1399.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -9741,6 +9753,10 @@
     [
      "2026-12-17",
      1799.99
+    ],
+    [
+     "2026-12-18",
+     1399.99
     ]
    ]
   },
@@ -9810,15 +9826,15 @@
      "sku": "FX608LPG-BB94",
      "url": "https://eshop.asus.com/us/rog/90nr0k11-m000y0-asus-tuf-gaming-f16--2026-.html",
      "manual": false,
-     "price": 2399.99,
+     "price": 2199.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:20Z",
+     "checked_at": "2026-12-18T11:22:41Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2399.99,
+   "price": 2199.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -10012,6 +10028,10 @@
     [
      "2026-12-17",
      2399.99
+    ],
+    [
+     "2026-12-18",
+     2199.99
     ]
    ]
   },
@@ -10079,15 +10099,15 @@
      "sku": "G615JHR-DB73",
      "url": "https://eshop.asus.com/us/rog/90nr0ll1-m00740-rog-strix-g16-2025.html",
      "manual": false,
-     "price": 1799.99,
+     "price": 1699.99,
      "in_stock": false,
-     "checked_at": "2026-12-17T11:22:41Z",
+     "checked_at": "2026-12-18T11:23:12Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 1799.99,
+   "price": 1699.99,
    "price_retailer": "ASUS Store",
    "price_status": "unavailable",
    "regular": null,
@@ -10281,6 +10301,10 @@
     [
      "2026-12-17",
      1799.99
+    ],
+    [
+     "2026-12-18",
+     1699.99
     ]
    ]
   },
@@ -10346,15 +10370,15 @@
      "sku": "G815JPR-SB94",
      "url": "https://eshop.asus.com/us/rog/90nr0lm1-m00630-rog-strix-g18-2025.html",
      "manual": false,
-     "price": 2499.99,
+     "price": 2299.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:37Z",
+     "checked_at": "2026-12-18T11:22:05Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2499.99,
+   "price": 2299.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -10548,6 +10572,10 @@
     [
      "2026-12-17",
      2499.99
+    ],
+    [
+     "2026-12-18",
+     2299.99
     ]
    ]
   },
@@ -10616,15 +10644,15 @@
      "sku": "GA403UP-CB94",
      "url": "https://eshop.asus.com/us/rog/90nr0lv1-m00270-rog-zephyrus-g14-2025.html",
      "manual": false,
-     "price": 2499.99,
+     "price": 2349.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:23:14Z",
+     "checked_at": "2026-12-18T11:22:44Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 2499.99,
+   "price": 2349.99,
    "price_retailer": "ASUS Store",
    "price_status": "live",
    "regular": null,
@@ -10818,6 +10846,10 @@
     [
      "2026-12-17",
      2499.99
+    ],
+    [
+     "2026-12-18",
+     2349.99
     ]
    ]
   },
@@ -10894,7 +10926,7 @@
      "manual": false,
      "price": 3599.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:26Z",
+     "checked_at": "2026-12-18T11:23:19Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11094,6 +11126,10 @@
     [
      "2026-12-17",
      3599.99
+    ],
+    [
+     "2026-12-18",
+     3599.99
     ]
    ]
   },
@@ -11165,9 +11201,9 @@
      "checked_at": "2026-12-16T11:22:55Z",
      "source": "eshop.asus.com product page",
      "verification_method": "retailer-html",
+     "on_sale": false,
      "stale": true,
-     "error": "RuntimeError: HTTP 404",
-     "on_sale": false
+     "error": "RuntimeError: HTTP 404"
     }
    ],
    "price": 3299.99,
@@ -11414,7 +11450,7 @@
      "manual": false,
      "price": 2533.64,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:49Z",
+     "checked_at": "2026-12-18T11:22:55Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11606,6 +11642,10 @@
     [
      "2026-12-17",
      2533.64
+    ],
+    [
+     "2026-12-18",
+     2533.64
     ]
    ]
   },
@@ -11676,7 +11716,7 @@
      "manual": false,
      "price": 1779.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:23:23Z",
+     "checked_at": "2026-12-18T11:23:06Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11876,6 +11916,10 @@
     [
      "2026-12-17",
      1779.99
+    ],
+    [
+     "2026-12-18",
+     1779.99
     ]
    ]
   },
@@ -11946,7 +11990,7 @@
      "manual": false,
      "price": 2989.99,
      "in_stock": false,
-     "checked_at": "2026-12-17T11:22:44Z",
+     "checked_at": "2026-12-18T11:23:16Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12142,6 +12186,10 @@
     [
      "2026-12-17",
      2989.99
+    ],
+    [
+     "2026-12-18",
+     2989.99
     ]
    ]
   },
@@ -12212,7 +12260,7 @@
      "manual": false,
      "price": 2868.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:57Z",
+     "checked_at": "2026-12-18T11:22:28Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12408,6 +12456,10 @@
     [
      "2026-12-17",
      2868.99
+    ],
+    [
+     "2026-12-18",
+     2868.99
     ]
    ]
   },
@@ -12480,7 +12532,7 @@
      "manual": false,
      "price": 2255.29,
      "in_stock": false,
-     "checked_at": "2026-12-17T11:22:53Z",
+     "checked_at": "2026-12-18T11:22:29Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12680,6 +12732,10 @@
     [
      "2026-12-17",
      2255.29
+    ],
+    [
+     "2026-12-18",
+     2255.29
     ]
    ]
   },
@@ -12752,7 +12808,7 @@
      "manual": false,
      "price": 2031.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:37Z",
+     "checked_at": "2026-12-18T11:22:41Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12944,6 +13000,10 @@
     [
      "2026-12-17",
      2031.99
+    ],
+    [
+     "2026-12-18",
+     2031.99
     ]
    ]
   },
@@ -13015,7 +13075,7 @@
      "manual": false,
      "price": 4840.24,
      "in_stock": false,
-     "checked_at": "2026-12-17T11:22:44Z",
+     "checked_at": "2026-12-18T11:23:07Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -13215,6 +13275,10 @@
     [
      "2026-12-17",
      4840.24
+    ],
+    [
+     "2026-12-18",
+     4840.24
     ]
    ]
   },
@@ -13284,15 +13348,15 @@
      "sku": "83F500M2US",
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-pro-series/legion-pro-7i-gen-10-16-inch-intel/83f500m2us",
      "manual": false,
-     "price": 3899.99,
+     "price": 3704.99,
      "in_stock": true,
-     "checked_at": "2026-12-17T11:22:23Z",
+     "checked_at": "2026-12-18T11:23:14Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
     }
    ],
-   "price": 3899.99,
+   "price": 3704.99,
    "price_retailer": "Lenovo.com",
    "price_status": "live",
    "regular": null,
@@ -13482,6 +13546,10 @@
     [
      "2026-12-17",
      3899.99
+    ],
+    [
+     "2026-12-18",
+     3704.99
     ]
    ]
   },
