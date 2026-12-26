@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T11:23:23Z",
+ "generated_at": "2026-12-26T11:23:07Z",
  "prices_as_of": "2026-11-27T20:16:46Z",
  "scrape": {
-  "started": "2026-12-25T11:21:56Z",
-  "finished": "2026-12-25T11:23:23Z",
+  "started": "2026-12-26T11:21:28Z",
+  "finished": "2026-12-26T11:23:07Z",
   "mode": "live",
   "runner": "github-actions",
   "ok": 19,
@@ -18,16 +18,16 @@
     "ok": 0,
     "failed": 77
    },
-   "razer": {
-    "ok": 0,
-    "failed": 2
-   },
    "lenovo": {
     "ok": 8,
     "failed": 0
    },
    "asus": {
     "ok": 11,
+    "failed": 2
+   },
+   "razer": {
+    "ok": 0,
     "failed": 2
    }
   },
@@ -116,7 +116,7 @@
      "deal_ends": "2026-11-29T04:59:00Z",
      "deal_label": "Black Friday deal",
      "stale": true,
-     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
+     "error": "skipped: site kept refusing requests this run"
     }
    ],
    "price": 949.99,
@@ -3634,7 +3634,7 @@
      "manual": false,
      "price": 1899.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:34Z",
+     "checked_at": "2026-12-26T11:22:55Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -3869,6 +3869,10 @@
     ],
     [
      "2026-12-25",
+     1899.99
+    ],
+    [
+     "2026-12-26",
      1899.99
     ]
    ]
@@ -7126,7 +7130,7 @@
      "manual": false,
      "price": 3699.99,
      "in_stock": false,
-     "checked_at": "2026-12-25T11:22:59Z",
+     "checked_at": "2026-12-26T11:22:21Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -7289,6 +7293,10 @@
     ],
     [
      "2026-12-25",
+     3699.99
+    ],
+    [
+     "2026-12-26",
      3699.99
     ]
    ]
@@ -7617,7 +7625,7 @@
      "manual": false,
      "price": 4299.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:23:07Z",
+     "checked_at": "2026-12-26T11:22:01Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -7792,6 +7800,10 @@
     ],
     [
      "2026-12-25",
+     4299.99
+    ],
+    [
+     "2026-12-26",
      4299.99
     ]
    ]
@@ -8286,7 +8298,7 @@
      "manual": false,
      "price": 4499.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:55Z",
+     "checked_at": "2026-12-26T11:22:34Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -8787,7 +8799,7 @@
      "verification_method": "browser-rendered",
      "on_sale": false,
      "stale": true,
-     "error": "skipped: site kept refusing requests this run"
+     "error": "PermissionError: robots.txt unreachable (TimeoutError: The read operation timed out), so the site is skipped this run"
     }
    ],
    "price": 5949.99,
@@ -9361,8 +9373,8 @@
      "url": "https://eshop.asus.com/us/rog/90nr0ks1-m00dz0-asus-tuf-gaming-a16-2025.html",
      "manual": false,
      "price": 1299.99,
-     "in_stock": true,
-     "checked_at": "2026-12-25T11:22:32Z",
+     "in_stock": false,
+     "checked_at": "2026-12-26T11:22:49Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9370,7 +9382,7 @@
    ],
    "price": 1299.99,
    "price_retailer": "ASUS Store",
-   "price_status": "live",
+   "price_status": "unavailable",
    "regular": null,
    "rating": null,
    "reviews": null,
@@ -9594,6 +9606,10 @@
     [
      "2026-12-25",
      1299.99
+    ],
+    [
+     "2026-12-26",
+     1299.99
     ]
    ]
   },
@@ -9663,7 +9679,7 @@
      "manual": false,
      "price": 1399.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:41Z",
+     "checked_at": "2026-12-26T11:22:33Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -9895,6 +9911,10 @@
     [
      "2026-12-25",
      1399.99
+    ],
+    [
+     "2026-12-26",
+     1399.99
     ]
    ]
   },
@@ -9966,7 +9986,7 @@
      "manual": false,
      "price": 2199.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:23:19Z",
+     "checked_at": "2026-12-26T11:22:44Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10198,6 +10218,10 @@
     [
      "2026-12-25",
      2199.99
+    ],
+    [
+     "2026-12-26",
+     2199.99
     ]
    ]
   },
@@ -10267,7 +10291,7 @@
      "manual": false,
      "price": 1699.99,
      "in_stock": false,
-     "checked_at": "2026-12-25T11:22:28Z",
+     "checked_at": "2026-12-26T11:22:14Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10499,6 +10523,10 @@
     [
      "2026-12-25",
      1699.99
+    ],
+    [
+     "2026-12-26",
+     1699.99
     ]
    ]
   },
@@ -10566,7 +10594,7 @@
      "manual": false,
      "price": 2299.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:23:13Z",
+     "checked_at": "2026-12-26T11:21:54Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -10798,6 +10826,10 @@
     [
      "2026-12-25",
      2299.99
+    ],
+    [
+     "2026-12-26",
+     2299.99
     ]
    ]
   },
@@ -10868,7 +10900,7 @@
      "manual": false,
      "price": 2349.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:38Z",
+     "checked_at": "2026-12-26T11:22:03Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11100,6 +11132,10 @@
     [
      "2026-12-25",
      2349.99
+    ],
+    [
+     "2026-12-26",
+     2349.99
     ]
    ]
   },
@@ -11176,7 +11212,7 @@
      "manual": false,
      "price": 3599.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:47Z",
+     "checked_at": "2026-12-26T11:21:54Z",
      "source": "eshop.asus.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11407,6 +11443,10 @@
     ],
     [
      "2026-12-25",
+     3599.99
+    ],
+    [
+     "2026-12-26",
      3599.99
     ]
    ]
@@ -11728,7 +11768,7 @@
      "manual": false,
      "price": 2666.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:47Z",
+     "checked_at": "2026-12-26T11:22:25Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -11952,6 +11992,10 @@
     [
      "2026-12-25",
      2666.99
+    ],
+    [
+     "2026-12-26",
+     2666.99
     ]
    ]
   },
@@ -12022,7 +12066,7 @@
      "manual": false,
      "price": 2159.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:23:12Z",
+     "checked_at": "2026-12-26T11:22:55Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12254,6 +12298,10 @@
     [
      "2026-12-25",
      2159.99
+    ],
+    [
+     "2026-12-26",
+     2159.99
     ]
    ]
   },
@@ -12324,7 +12372,7 @@
      "manual": false,
      "price": 2879.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:23:22Z",
+     "checked_at": "2026-12-26T11:21:53Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12552,6 +12600,10 @@
     [
      "2026-12-25",
      2879.99
+    ],
+    [
+     "2026-12-26",
+     2879.99
     ]
    ]
   },
@@ -12622,7 +12674,7 @@
      "manual": false,
      "price": 2859.99,
      "in_stock": true,
-     "checked_at": "2026-12-25T11:22:21Z",
+     "checked_at": "2026-12-26T11:22:40Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -12850,6 +12902,10 @@
     [
      "2026-12-25",
      2859.99
+    ],
+    [
+     "2026-12-26",
+     2859.99
     ]
    ]
   },
@@ -12922,7 +12978,7 @@
      "manual": false,
      "price": 2373.99,
      "in_stock": false,
-     "checked_at": "2026-12-25T11:22:29Z",
+     "checked_at": "2026-12-26T11:23:06Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -13154,6 +13210,10 @@
     [
      "2026-12-25",
      2373.99
+    ],
+    [
+     "2026-12-26",
+     2373.99
     ]
    ]
   },
@@ -13225,8 +13285,8 @@
      "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5i-gen-10-15-inch-intel/83f00006us",
      "manual": false,
      "price": 2031.99,
-     "in_stock": true,
-     "checked_at": "2026-12-25T11:22:21Z",
+     "in_stock": false,
+     "checked_at": "2026-12-26T11:22:29Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -13234,7 +13294,7 @@
    ],
    "price": 2031.99,
    "price_retailer": "Lenovo.com",
-   "price_status": "live",
+   "price_status": "unavailable",
    "regular": null,
    "rating": null,
    "reviews": null,
@@ -13450,6 +13510,10 @@
     [
      "2026-12-25",
      2031.99
+    ],
+    [
+     "2026-12-26",
+     2031.99
     ]
    ]
   },
@@ -13521,7 +13585,7 @@
      "manual": false,
      "price": 5094.99,
      "in_stock": false,
-     "checked_at": "2026-12-25T11:22:51Z",
+     "checked_at": "2026-12-26T11:22:14Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -13753,6 +13817,10 @@
     [
      "2026-12-25",
      5094.99
+    ],
+    [
+     "2026-12-26",
+     5094.99
     ]
    ]
   },
@@ -13824,7 +13892,7 @@
      "manual": false,
      "price": 3899.99,
      "in_stock": false,
-     "checked_at": "2026-12-25T11:22:58Z",
+     "checked_at": "2026-12-26T11:22:25Z",
      "source": "www.lenovo.com product page",
      "stale": false,
      "verification_method": "retailer-html"
@@ -14051,6 +14119,10 @@
     ],
     [
      "2026-12-25",
+     3899.99
+    ],
+    [
+     "2026-12-26",
      3899.99
     ]
    ]
